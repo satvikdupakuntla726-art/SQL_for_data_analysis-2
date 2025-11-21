@@ -1,0 +1,14 @@
+📌 Project Overview
+
+This project performs Sales Trend Analysis using SQL aggregations to understand how revenue and order volume change month by month.
+You will learn how to use SQL functions like SUM(), COUNT(), GROUP BY, and date functions to extract insights from sales data.
+
+The analysis uses a table named online_sales containing:
+
+order_id
+
+product_id
+
+order_date
+
+amount
